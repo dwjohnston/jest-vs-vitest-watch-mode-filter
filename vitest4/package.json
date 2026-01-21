@@ -1,0 +1,16 @@
+{
+  "name": "vitest-play2",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx vitest"
+  },
+  "devDependencies": {
+    "vitest": "4.0.17",
+    "typescript": "^5.9.3"
+  }
+}
